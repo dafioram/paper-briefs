@@ -1,0 +1,15 @@
+{
+  "name": "paper-briefs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static research paper brief library with critical analysis, KaTeX math, and GitHub Pages deployment.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check-only"
+  },
+  "dependencies": {
+    "katex": "^0.16.11",
+    "marked": "^15.0.0"
+  }
+}

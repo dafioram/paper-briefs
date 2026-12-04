@@ -1,0 +1,19 @@
+{
+  "title": "Exact Paper Title",
+  "authors": ["First Author", "Second Author"],
+  "year": 2024,
+  "venue": "arXiv",
+  "tldr": "One or two sentences stating the actual takeaway and any major caveat.",
+  "tags": ["domain-tag", "method-tag", "theoretical"],
+  "date_added": "2026-12-03",
+  "pdf": null,
+  "source_url": "https://arxiv.org/abs/0000.00000",
+  "arxiv_id": null,
+  "doi": null,
+  "related": [],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "model-name",
+    "updated": "2026-12-03"
+  }
+}

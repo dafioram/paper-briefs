@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light dark" />
+<title>{{PAGE_TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="../../assets/katex/katex.min.css" />
+<link rel="stylesheet" href="../../assets/style.css" />
+</head>
+<body class="page-brief">
+<nav class="topbar" aria-label="Breadcrumb">
+  <div class="topbar-inner">
+    <a class="back-link" href="../../index.html">&larr; All Paper Briefs</a>
+  </div>
+</nav>
+
+<div class="brief-shell">
+  <header class="brief-header">
+    <p class="eyebrow">{{EYEBROW}}</p>
+    <h1>{{TITLE}}</h1>
+    <p class="brief-authors">{{AUTHORS}}</p>
+    <div class="brief-tags">{{TAGS}}</div>
+    <div class="brief-actions">
+      {{ACTIONS}}
+    </div>
+  </header>
+
+  <div class="brief-layout">
+    <article class="prose" id="brief-content">
+      {{CONTENT}}
+      {{RELATED}}
+    </article>
+
+    <aside class="toc-rail" aria-label="Page outline">
+      {{TOC}}
+    </aside>
+  </div>
+
+  <footer class="site-footer brief-footer">
+    <span>{{FOOTER_META}}</span>
+  </footer>
+</div>
+
+<script type="text/plain" id="bibtex-data">{{BIBTEX}}</script>
+<script src="../../assets/reader.js"></script>
+{{MERMAID_SCRIPT}}
+</body>
+</html>
