@@ -1,0 +1,22 @@
+{
+  "title": "Tax Uncertainty and Retirement Savings Diversification",
+  "authors": ["David C. Brown", "Scott Cederburg", "Michael S. O'Doherty"],
+  "year": 2017,
+  "venue": "Journal of Financial Economics",
+  "tldr": "Models optimal Traditional (pre-tax) vs. Roth (post-tax) allocation under both progressive brackets and bootstrapped U.S. tax-schedule uncertainty (1913–2015), showing most households—especially young, high-income earners—benefit strongly from diversifying across both accounts, approximated within ~3–6 bps/yr by a simple rule: 100% Roth in the lowest bracket, otherwise (Age + 20)% Traditional and the rest Roth.",
+  "tags": ["finance", "portfolio-choice", "retirement", "tax-planning"],
+  "date_added": "2026-12-04",
+  "pdf": null,
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2799288",
+  "arxiv_id": null,
+  "doi": "10.1016/j.jfineco.2017.10.001",
+  "related": [
+    "anarkulova-2022-stocks-long-run",
+    "anarkulova-2025-beyond-status-quo"
+  ],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "Gemini 4 Neon",
+    "updated": "2026-12-04"
+  }
+}

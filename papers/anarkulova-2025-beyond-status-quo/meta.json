@@ -10,7 +10,10 @@
   "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4590406",
   "arxiv_id": null,
   "doi": null,
-  "related": [],
+  "related": [
+    "anarkulova-2022-stocks-long-run",
+    "brown-2017-tax-uncertainty-retirement"
+  ],
   "summary_meta": {
     "rubric_version": "v1",
     "model": "Gemini 4 Neon",

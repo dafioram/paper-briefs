@@ -1,0 +1,22 @@
+{
+  "title": "Stocks for the Long Run? Evidence from a Broad Sample of Developed Markets",
+  "authors": ["Aizhan Anarkulova", "Scott Cederburg", "Michael S. O'Doherty"],
+  "year": 2022,
+  "venue": "Journal of Financial Economics",
+  "tldr": "Introduces a 39-developed-country (1841–2019) stationary block-bootstrap dataset and finds a 12.1% chance that a single-country domestic stock investor loses real purchasing power over 30 years (vs. 1.2% in U.S. data)—yet in portfolio choice, optimal equity jumps from 43% (vs. an inflation-protected asset) to 99% (vs. nominal cash), foreshadowing their later 100%-equity global lifecycle thesis.",
+  "tags": ["finance", "portfolio-choice", "retirement", "empirical"],
+  "date_added": "2026-12-04",
+  "pdf": null,
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3594660",
+  "arxiv_id": null,
+  "doi": "10.1016/j.jfineco.2021.06.040",
+  "related": [
+    "anarkulova-2025-beyond-status-quo",
+    "brown-2017-tax-uncertainty-retirement"
+  ],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "Gemini 4 Neon",
+    "updated": "2026-12-04"
+  }
+}
