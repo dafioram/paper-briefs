@@ -1,0 +1,23 @@
+{
+  "title": "The Safe Withdrawal Rate: Evidence from a Broad Sample of Developed Markets",
+  "authors": ["Aizhan Anarkulova", "Scott Cederburg", "Michael S. O'Doherty", "Richard Sias"],
+  "year": 2025,
+  "venue": "Journal of Pension Economics and Finance",
+  "tldr": "Tests Bengen's 4% rule using a 38-developed-country (1890–2019) block bootstrap paired with SSA couple mortality tables, finding a 17.4% financial ruin rate for a domestic 60/40 portfolio and a 5%-ruin safe withdrawal rate of just 2.26% (vs. 4.22% in U.S. data)—though the static tests exclude international stocks, TIPS, and flexible spending decline.",
+  "tags": ["finance", "portfolio-choice", "retirement", "empirical"],
+  "date_added": "2026-12-04",
+  "pdf": null,
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4227132",
+  "arxiv_id": null,
+  "doi": "10.1017/S1474747225000010",
+  "related": [
+    "anarkulova-2022-stocks-long-run",
+    "anarkulova-2025-beyond-status-quo",
+    "brown-2017-tax-uncertainty-retirement"
+  ],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "Gemini 4 Neon",
+    "updated": "2026-12-04"
+  }
+}
