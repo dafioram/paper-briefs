@@ -1,0 +1,19 @@
+{
+  "title": "Beyond the Status Quo: A Critical Assessment of Lifecycle Investment Advice",
+  "authors": ["Aizhan Anarkulova", "Scott Cederburg", "Michael S. O'Doherty"],
+  "year": 2025,
+  "venue": "SSRN Working Paper",
+  "tldr": "Using a 39-country (1890-2023) block-bootstrap lifecycle model, finds a static 33% domestic / 67% international all-equity portfolio beats target-date funds and 60/40 on wealth, ruin risk, and utility—though the case against bonds relies on single-country nominal bonds (no TIPS or global bonds), a 17%-equity late-retirement TDF benchmark, a strong Social Security floor, and zero behavioral panic.",
+  "tags": ["finance", "portfolio-choice", "retirement", "empirical"],
+  "date_added": "2026-12-04",
+  "pdf": null,
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4590406",
+  "arxiv_id": null,
+  "doi": null,
+  "related": [],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "Gemini 4 Neon",
+    "updated": "2026-12-04"
+  }
+}
