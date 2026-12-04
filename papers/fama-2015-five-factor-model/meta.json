@@ -1,0 +1,19 @@
+{
+  "title": "A Five-Factor Asset Pricing Model",
+  "authors": ["Eugene F. Fama", "Kenneth R. French"],
+  "year": 2015,
+  "venue": "Journal of Financial Economics",
+  "tldr": "Extends the Fama-French three-factor model with profitability (RMW) and investment (CMA), improving cross-sectional fit and making HML redundant in 1963-2013 U.S. data—but all models are still formally rejected by GRS tests, momentum is omitted, and small unprofitable high-investment stocks remain an unexplained lethal corner.",
+  "tags": ["finance", "asset-pricing", "factor-models", "empirical"],
+  "date_added": "2026-12-03",
+  "pdf": null,
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2287202",
+  "arxiv_id": null,
+  "doi": "10.1016/j.jfineco.2014.10.010",
+  "related": [],
+  "summary_meta": {
+    "rubric_version": "v1",
+    "model": "Gemini 4 Neon",
+    "updated": "2026-12-03"
+  }
+}
